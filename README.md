@@ -130,3 +130,17 @@ faster-whisper/ctranslate2, audioop-lts, ...).
 - [`vector-korean-wirepod`](https://github.com/keunseoksong/vector-korean-wirepod) — desktop robot client
 
 Models and download links: [`docs/MODELS.md`](docs/MODELS.md) · Agent guide: [`docs/AGENT.md`](docs/AGENT.md)
+
+---
+
+# License / 라이선스
+
+- **Our code**: MIT — see [`LICENSE`](LICENSE).
+- **Third-party components** (bundled source, runtime deps, fonts, models): see
+  [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). Each part keeps its own license; nothing here is
+  GPL/AGPL, so MIT + Apache-2.0 + OFL components combine without copyleft conflict.
+- **Models are not distributed** — download links only (`docs/MODELS.md`). Model licenses (Apache-2.0 for
+  Qwen3-TTS, MIT for Whisper weights) apply to whoever downloads them.
+
+자체 코드는 MIT, 서드파티는 각자의 라이선스를 따릅니다(고지는 `THIRD_PARTY_NOTICES.md`).
+모델 가중치는 저장소에 포함하지 않고 링크만 제공합니다 — 가중치 라이선스는 내려받는 사람에게 적용됩니다.
